@@ -8,11 +8,11 @@ Welcome to the repository of my official personal portfolio and online resume. T
 
 ---
 
-## 💡 About The Project
+##  About The Project
 
 Unlike traditional static portfolios, this resume website leverages the **Django Web Framework** for robust backend management, structured URL routing, and dynamic view rendering. The entire user experience is built from scratch with semantic frontend technologies to ensure high performance and pixel-perfect responsiveness.
 
-### 🚀 Key Highlights & Architecture
+###  Key Highlights & Architecture
 * **Django Architecture:** Utilizes Django's clean Model-View-Template (MVT) pattern for scalable web development.
 * **Modern UI/UX:** Crafted with custom **CSS3 animations**, structural **HTML5 layout**, and dynamic **JavaScript** components for smooth user interaction.
 * **Fully Responsive:** Optimized for all screen sizes, including desktops, tablets, and mobile devices.
@@ -20,7 +20,7 @@ Unlike traditional static portfolios, this resume website leverages the **Django
 
 ---
 
-## 🛠️ Technical Stack
+##  Technical Stack
 
 | Backend | Frontend | Environment & Database |
 | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ Unlike traditional static portfolios, this resume website leverages the **Django
 
 ---
 
-## 📂 Core Structure Overview
+##  Core Structure Overview
 
 * `core/` - Main Django configuration, security settings, and URL routing.
 * `resume/` - The central app driving the portfolio views and structure.
