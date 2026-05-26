@@ -1,4 +1,4 @@
-# 📄 Django-Powered Professional Resume Website
+#  Django-Powered Professional Resume Website
 
 [![Python](https://img.shields.io/badge/Backend-Python%20%2F%20Django-blue?logo=django&logoColor=white)](https://www.djangoproject.com)
 [![Frontend](https://img.shields.io/badge/Frontend-HTML5%20%2F%20CSS3%20%2F%20JS-orange?logo=javascript&logoColor=white)](#)
