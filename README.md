@@ -1,42 +1,59 @@
-#  Django-Powered Professional Resume Website
+# Rojina Lotfi — Personal Portfolio
 
-[![Python](https://img.shields.io/badge/Backend-Python%20%2F%20Django-blue?logo=django&logoColor=white)](https://www.djangoproject.com)
 [![Frontend](https://img.shields.io/badge/Frontend-HTML5%20%2F%20CSS3%20%2F%20JS-orange?logo=javascript&logoColor=white)](#)
-[![Status](https://img.shields.io/badge/Deployment-Live%20on%20Render-green?logo=render&logoColor=white)](#)
+[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-222?logo=github&logoColor=white)](#deploy-to-github-pages)
 
-Welcome to the repository of my official personal portfolio and online resume. This project is a full-stack, responsive web application designed to showcase my software development skills, professional experience, and technical projects in a clean, modern, and interactive interface.
+A fast, responsive single-page portfolio built with plain HTML, CSS, and
+JavaScript. No build step, no framework, no backend — just static files ready to
+serve from anywhere, including GitHub Pages.
 
----
+## Features
 
-##  About The Project
+- Responsive layout with a mobile navigation menu
+- Light / dark theme toggle that remembers your choice (`localStorage`)
+- Scroll-aware navbar and smooth in-page navigation
+- Self-hosted Inter variable font
+- Zero dependencies
 
-Unlike traditional static portfolios, this resume website leverages the **Django Web Framework** for robust backend management, structured URL routing, and dynamic view rendering. The entire user experience is built from scratch with semantic frontend technologies to ensure high performance and pixel-perfect responsiveness.
+## Project structure
 
-###  Key Highlights & Architecture
-* **Django Architecture:** Utilizes Django's clean Model-View-Template (MVT) pattern for scalable web development.
-* **Modern UI/UX:** Crafted with custom **CSS3 animations**, structural **HTML5 layout**, and dynamic **JavaScript** components for smooth user interaction.
-* **Fully Responsive:** Optimized for all screen sizes, including desktops, tablets, and mobile devices.
-* **Production-Ready Clean Code:** Formatted professionally with strict environment isolation (`.gitignore`) ensuring no local environment artifacts or databases are leaked.
+```
+.
+├── index.html                     # The page
+├── static/
+│   ├── css/styles.css             # All styles
+│   ├── js/main.js                 # Theme toggle, nav, small interactions
+│   └── fonts/                     # Inter variable font
+├── .nojekyll                      # Serve files as-is (skip Jekyll)
+└── .github/workflows/deploy.yml   # Auto-deploy to GitHub Pages
+```
 
----
+## Run locally
 
-##  Technical Stack
+Everything is static, so any static server works. From the project root:
 
-| Backend | Frontend | Environment & Database |
-| :--- | :--- | :--- |
-| • Python 3 | • HTML5 (Semantic Layout) | • SQLite3 (Local Dev) |
-| • Django Framework | • CSS3 (Flexbox/Grid & Animations) | • Environment Isolation (`venv`) |
-| | • JavaScript (Dynamic UI/UX) | • Git / Version Control |
+```bash
+python3 -m http.server 8000
+```
 
----
+Then open <http://localhost:8000>. You can also just open `index.html` directly.
 
-##  Core Structure Overview
+## Deploy to GitHub Pages
 
-* `core/` - Main Django configuration, security settings, and URL routing.
-* `resume/` - The central app driving the portfolio views and structure.
-* `templates/` - Clean, reusable HTML templates for the resume layout.
-* `static/` - Production-ready asset directories housing custom CSS, responsive scripts, and profile media.
+This repo is preconfigured to deploy automatically.
 
----
+1. Push to the `main` branch of your GitHub repository.
+2. In the repository, open **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 
-*Feel free to explore the codebase. This repository stands as a direct demonstration of my architectural understanding of full-stack development, version control best practices, and clean code deployment.*
+Every push to `main` then rebuilds and publishes the site. The live URL shows up
+in the **Actions** run summary and under **Settings → Pages**
+(typically `https://<username>.github.io/<repo>/`).
+
+> Prefer the classic flow? Instead set **Source** to
+> *Deploy from a branch → main / (root)*. The included `.nojekyll` file keeps
+> Pages from running the files through Jekyll.
+
+## License
+
+See [LICENSE](LICENSE).

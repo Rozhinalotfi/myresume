@@ -1,8 +1,10 @@
-venv/
-.venv/
-env/
-__pycache__/
-*.pyc
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
 .vscode/
-*.db
-*.sqlite3
+.idea/
+
+# Logs
+*.log
